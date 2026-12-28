@@ -10,8 +10,11 @@ def get_status(rate):
     return "Within target"
 
 file = Path.home() / "ai-learning" / "errors.csv"
+report = Path.home() / "ai-learning" / "report.txt"
 
-with open(file) as f:
+with open(file) as f, open(report, "w") as out:
     for row in csv.DictReader(f):
         rate = get_rate(int(row["errors"]), int(row["patients"]))
-        print(f"{row['department']}: {rate:.1f}% {get_status(rate)}")
+        line = f"{row['department']}: {rate:.1f}% {get_status(rate)}"
+        print(line)
+        out.write(line + "\n")

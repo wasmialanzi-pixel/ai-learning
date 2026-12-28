@@ -1,0 +1,4 @@
+ICU: 7.5% Above target
+ER: 3.3% Within target
+Pharmacy: 1.7% Within target
+Laboratory: 6.7% Above target
