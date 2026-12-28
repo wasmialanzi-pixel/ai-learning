@@ -2,7 +2,7 @@ import csv
 from pathlib import Path
 
 def get_rate(errors, patients):
-    return errors / patients * 100
+    return errors / patients * 200
 
 def get_status(rate):
     if rate > 5:
