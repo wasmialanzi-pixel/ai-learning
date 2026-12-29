@@ -1,5 +1,9 @@
 while True:
-    stock = int(input("How many boxes? "))
+    try:
+        stock = int(input("How many boxes? "))
+    except ValueError:
+        print("Please type a number")
+        continue
     if stock > 10:
         print("available")
     elif stock > 0:
